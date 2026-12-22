@@ -1,0 +1,11 @@
+scope,model,tests,nominal_p05,FDR10_pooled,FDR10_gbm_within_cell,FDR10_gbm_all_cells,expected_false_pos_p05
+S9 cells (36 outcome x timepoint),published,1451,96,39,12,0,72.5
+S9 cells (36 outcome x timepoint),plus_SD,1451,94,37,6,0,72.5
+S9 cells (36 outcome x timepoint),plus_race,1451,82,23,8,1,72.5
+S9 cells (36 outcome x timepoint),plus_SD_race,1451,89,10,7,4,72.5
+S9 cells (36 outcome x timepoint),plus_SD_race_log,1451,100,11,22,0,72.5
+All cells (74),published,3037,200,46,24,0,151.8
+All cells (74),plus_SD,3037,198,46,24,0,151.8
+All cells (74),plus_race,3037,178,34,17,0,151.8
+All cells (74),plus_SD_race,3037,188,19,20,0,151.8
+All cells (74),plus_SD_race_log,3037,209,22,36,0,151.8

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Reanalysis of Lee et al. (2026) eBioMedicine 133:106533: social disadvantage, FDR control and mediation"
+authors:
+  - family-names: "Karl"
+    given-names: "Jablonowski"
+    affiliation: "Children's Health Defense"
+  - family-names: "Brian"
+    given-names: "Hooker"
+    affiliation: "Children's Health Defense"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+references:
+  - type: article
+    title: "Infant gut microbiome neuroactive pathways link to social disadvantage, toddler neurodevelopment, cognitive and behavioural outcomes: a longitudinal cohort study"
+    authors:
+      - family-names: Lee
+        given-names: Giljae
+      - family-names: Rosa
+        given-names: Bruce A.
+    journal: eBioMedicine
+    volume: 133
+    start: 106533
+    year: 2026
